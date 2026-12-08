@@ -18,7 +18,7 @@ export default function ImpressumPage() {
           <div className="prose prose-invert max-w-none space-y-8">
             <section>
               <h2 className="text-xl font-semibold text-foreground mb-4">
-                Angaben gemäß § 5 TMG
+                Angaben gemäß § 5 DDG
               </h2>
               <p className="text-muted-foreground">
                 {business.name}<br />
@@ -44,7 +44,11 @@ export default function ImpressumPage() {
               <p className="text-muted-foreground">
                 Berufsbezeichnung: Friseur / Barbier<br />
                 Zuständige Kammer: Handwerkskammer für Mittelfranken<br />
-                Verliehen in: Deutschland
+                Verliehen in: Deutschland<br />
+                Berufsrechtliche Regelung:{" "}
+                <a href="https://www.gesetze-im-internet.de/hwo/" className="text-primary hover:underline">
+                  Handwerksordnung (HwO)
+                </a>
               </p>
             </section>
 
@@ -53,17 +57,6 @@ export default function ImpressumPage() {
                 Streitschlichtung
               </h2>
               <p className="text-muted-foreground">
-                Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:{" "}
-                <a
-                  href="https://ec.europa.eu/consumers/odr/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary hover:underline"
-                >
-                  https://ec.europa.eu/consumers/odr/
-                </a>
-              </p>
-              <p className="text-muted-foreground mt-4">
                 Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
                 Verbraucherschlichtungsstelle teilzunehmen.
               </p>
@@ -74,18 +67,8 @@ export default function ImpressumPage() {
                 Haftung für Inhalte
               </h2>
               <p className="text-muted-foreground">
-                Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten
-                nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als
-                Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde
-                Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige
-                Tätigkeit hinweisen.
-              </p>
-              <p className="text-muted-foreground mt-4">
-                Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den
-                allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch
-                erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei
-                Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend
-                entfernen.
+                Für eigene Inhalte auf diesen Seiten sind wir nach den allgemeinen Gesetzen verantwortlich.
+                Bei Bekanntwerden von Rechtsverletzungen werden wir die betroffenen Inhalte umgehend entfernen.
               </p>
             </section>
 
